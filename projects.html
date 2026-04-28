@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Basant's Portfolio</title>
+    <meta name="description" content="Explore DevOps projects and infrastructure solutions">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/projects.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-text">Basant's Portfolio</span>
+            </a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="projects.html" class="nav-link active">Projects</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Featured Projects</h1>
+                <p>Infrastructure solutions and DevOps implementations</p>
+            </div>
+        </section>
+
+        <section class="projects-filter">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="kubernetes">Kubernetes</button>
+                    <button class="filter-btn" data-filter="docker">Docker</button>
+                    <button class="filter-btn" data-filter="aws">AWS</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects-grid">
+            <div class="container">
+                <div class="projects-container" id="projects-container">
+                    <div class="project-card" data-category="kubernetes aws">
+                        <div class="project-image">
+                            <img src="https://via.placeholder.com/400x250/0a0a0a/00d4ff?text=EKS+Architecture" alt="EKS Multi-Region Architecture">
+                        </div>
+                        <div class="project-content">
+                            <h3>EKS Multi-Region Setup</h3>
+                            <p>Highly available Kubernetes clusters across 3 AWS regions with automated failover and disaster recovery.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">EKS</span>
+                                <span class="tech-tag">Terraform</span>
+                                <span class="tech-tag">ArgoCD</span>
+                            </div>
+                            <a href="project-detail.html" class="project-link">View Details</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="docker kubernetes">
+                        <div class="project-image">
+                            <img src="https://via.placeholder.com/400x250/0a0a0a/00d4ff?text=Microservices+Platform" alt="Microservices Platform">
+                        </div>
+                        <div class="project-content">
+                            <h3>Microservices Platform</h3>
+                            <p>Complete containerization strategy for legacy monolith to microservices migration using Docker and Kubernetes.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Docker</span>
+                                <span class="tech-tag">Helm</span>
+                                <span class="tech-tag">Istio</span>
+                            </div>
+                            <a href="project-detail.html" class="project-link">View Details</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="aws">
+                        <div class="project-image">
+                            <img src="https://via.placeholder.com/400x250/0a0a0a/00d4ff?text=Serverless+CI/CD" alt="Serverless CI/CD Pipeline">
+                        </div>
+                        <div class="project-content">
+                            <h3>Serverless CI/CD Pipeline</h3>
+                            <p>Fully automated deployment pipeline using AWS Lambda, CodePipeline, and CloudFormation for serverless applications.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">AWS Lambda</span>
+                                <span class="tech-tag">CodePipeline</span>
+                                <span class="tech-tag">SAM</span>
+                            </div>
+                            <a href="project-detail.html" class="project-link">View Details</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="docker">
+                        <div class="project-image">
+                            <img src="https://via.placeholder.com/400x250/0a0a0a/00d4ff?text=Docker+Registry" alt="Private Docker Registry">
+                        </div>
+                        <div class="project-content">
+                            <h3>Private Docker Registry</h3>
+                            <p>Secure, scalable Docker registry with vulnerability scanning and multi-region replication using Harbor.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Harbor</span>
+                                <span class="tech-tag">Trivy</span>
+                                <span class="tech-tag">Redis</span>
+                            </
